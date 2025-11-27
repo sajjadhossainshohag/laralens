@@ -1,0 +1,15 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Feature extends Model
+{
+    protected $guarded = [];
+
+    public function release()
+    {
+        return $this->belongsTo(Release::class);
+    }
+}
